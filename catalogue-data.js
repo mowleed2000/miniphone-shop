@@ -1,315 +1,108 @@
-// Official Mini Phone Shop in-store product catalogue
+// Mini Phone Shop catalogue. Product photos are local assets under catalogue-images/incoming-92.
+const image = (name) => `catalogue-images/incoming-92/${name}`;
+const makeProduct = (name, category, brand, price, photo, description = '') => ({
+  name, category, brand, price, image: image(photo), variants: [], models: [], flavors: [],
+  description: description || `${name}. Contact the shop to confirm current stock and details.`
+});
+
 const productsData = [
-  {
-    "name": "Dell Latitude 7320 Touch",
-    "category": "Laptops & Computers",
-    "brand": "Dell",
-    "price": "Enquire for price",
-    "image": "catalogue-images/Dell Latitude 7320 Touch.webp",
-    "variants": [
-      "Touchscreen",
-      "Intel Core i5/i7",
-      "16GB RAM",
-      "NVMe SSD",
-      "Grade A Refurbished"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "Dell Latitude 7320 Touchscreen ultra-portable business laptop with Full HD touch display, high-speed NVMe SSD, and all-day battery life."
-  },
-  {
-    "name": "Lenovo Yoga Slim 6 14IRH8",
-    "category": "Laptops & Computers",
-    "brand": "Lenovo",
-    "price": "Enquire for price",
-    "image": "catalogue-images/Lenovo Yoga Slim 6 14IRH8.webp",
-    "variants": [
-      "14-inch OLED",
-      "Intel 13th Gen Core",
-      "16GB LPDDR5",
-      "512GB SSD",
-      "Aluminium Chassis"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "Lenovo Yoga Slim 6 14IRH8 premium ultra-slim laptop featuring stunning high-resolution display, 13th Gen Intel processor, and lightweight design."
-  },
-  {
-    "name": "Apple MacBook Air 13-inch (A1932)",
-    "category": "Laptops & Computers",
-    "brand": "Apple",
-    "price": "Enquire for price",
-    "image": "catalogue-images/Apple MacBook Air A1932 (2019).webp",
-    "variants": [
-      "13.3-inch Retina Display",
-      "Intel Core i5",
-      "8GB RAM",
-      "Touch ID",
-      "Space Grey"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "Apple MacBook Air 13-inch (A1932) with True Tone Retina display, Touch ID, dual Thunderbolt 3 ports, and sleek lightweight unibody."
-  },
-  {
-    "name": "Microsoft Surface Book 2",
-    "category": "Laptops & Computers",
-    "brand": "Microsoft",
-    "price": "Enquire for price",
-    "image": "catalogue-images/Microsoft Surface Book 2.jpg",
-    "variants": [
-      "Detachable 2-in-1 PixelSense",
-      "Intel Core i7",
-      "16GB RAM",
-      "Dedicated Graphics",
-      "Silver"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "Microsoft Surface Book 2 versatile 2-in-1 laptop and tablet with detachable high-res PixelSense touchscreen, robust hinge, and powerhouse performance."
-  },
-  {
-    "name": "Apple iMac 21.5-inch 4K Retina (A2116)",
-    "category": "Laptops & Computers",
-    "brand": "Apple",
-    "price": "Enquire for price",
-    "image": "catalogue-images/Apple iMac A2116 (2019 Retina).webp",
-    "variants": [
-      "21.5-inch 4K Retina Display",
-      "Intel Quad-Core",
-      "SSD Upgradeable",
-      "Silver"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "Apple iMac 21.5-inch (A2116) featuring a breathtaking 4K Retina display, ultra-thin profile, crystal-clear FaceTime HD camera, and pristine audio."
-  },
-  {
-    "name": "AMD Ryzen 5 5000 Series Processor",
-    "category": "PC Components & Hardware",
-    "brand": "AMD",
-    "price": "Enquire for price",
-    "image": "catalogue-images/AMD Ryzen 5 5000 Series Processor.webp",
-    "variants": [
-      "Socket AM4",
-      "6 Cores / 12 Threads",
-      "Up to 4.6GHz Boost",
-      "PCIe 4.0 Ready"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "AMD Ryzen 5 5000 series desktop processor delivering powerhouse gaming, multitasking, and creative productivity performance."
-  },
-  {
-    "name": "Gigabyte P750BS 750W Power Supply",
-    "category": "PC Components & Hardware",
-    "brand": "Gigabyte",
-    "price": "Enquire for price",
-    "image": "catalogue-images/Gigabyte P750BS.jpg",
-    "variants": [
-      "750W",
-      "80 PLUS Bronze Certified",
-      "120mm Hydraulic Bearing Fan",
-      "Single +12V Rail"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "Gigabyte P750BS 750W power supply unit built with reliable capacitors, silent cooling, and full electrical protection for gaming rigs."
-  },
-  {
-    "name": "EVO Labs Professional Power Supply",
-    "category": "PC Components & Hardware",
-    "brand": "EVO Labs",
-    "price": "Enquire for price",
-    "image": "catalogue-images/EVO Labs Professional Power Supply.jpg",
-    "variants": [
-      "ATX PSU",
-      "Silent Fan",
-      "High Efficiency",
-      "Multiple SATA & PCIe Connectors"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "EVO Labs professional desktop power supply unit designed for stable system power, low acoustic noise, and dependable longevity."
-  },
-  {
-    "name": "MAIWO 2.5 SATA HDD / SSD Enclosure",
-    "category": "PC Components & Hardware",
-    "brand": "MAIWO",
-    "price": "Enquire for price",
-    "image": "catalogue-images/MAIWO Generic 2.5 SATA HDD.jpg",
-    "variants": [
-      "USB 3.0 High Speed",
-      "Tool-Free Installation",
-      "Fits 2.5 SATA HDD / SSD",
-      "Up to 5Gbps"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "MAIWO 2.5-inch SATA hard drive and SSD external enclosure for instant data recovery, drive cloning, and portable external storage."
-  },
-  {
-    "name": "TP-Link Gigabit PCI Express Network Adapter",
-    "category": "PC Components & Hardware",
-    "brand": "TP-Link",
-    "price": "Enquire for price",
-    "image": "catalogue-images/TP-Link Gigabit PCI Express Network Adapter.jpg",
-    "variants": [
-      "10/100/1000Mbps",
-      "PCIe x1 Interface",
-      "Low-Profile Bracket Included",
-      "Wake-on-LAN"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "TP-Link TG-3468 Gigabit PCIe network adapter providing ultra-fast wired Ethernet connectivity for desktop PCs."
-  },
-  {
-    "name": "Marvo Scorpion Atlas 60 FN-41 Laptop Cooler",
-    "category": "PC Components & Hardware",
-    "brand": "Marvo",
-    "price": "Enquire for price",
-    "image": "catalogue-images/Marvo Scorpion Atlas 60 FN-41.jpg",
-    "variants": [
-      "Multi-Fan Cooling",
-      "Adjustable Angle Stand",
-      "Blue LED Lighting",
-      "Dual USB Pass-Through"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "Marvo Scorpion Atlas 60 gaming laptop cooling pad with high-airflow fans, ergonomic height angles, and USB pass-through."
-  },
-  {
-    "name": "TP-Link AV600 Powerline Starter Kit",
-    "category": "Tech Accessories",
-    "brand": "TP-Link",
-    "price": "Enquire for price",
-    "image": "catalogue-images/TP-Link AV600.jpg",
-    "variants": [
-      "Up to 600Mbps",
-      "Plug and Play",
-      "HomePlug AV Standard",
-      "Twin Pack"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "TP-Link AV600 powerline starter kit turns existing electrical wiring into a high-speed wired internet network without running cables."
-  },
-  {
-    "name": "TP-Link TD-W8961N 300Mbps Wireless Modem Router",
-    "category": "Tech Accessories",
-    "brand": "TP-Link",
-    "price": "Enquire for price",
-    "image": "catalogue-images/TP-Link TD-W8961N.jpg",
-    "variants": [
-      "300Mbps Wi-Fi",
-      "4 Fast Ethernet Ports",
-      "2x 5dBi Antennas",
-      "ADSL2+"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "TP-Link TD-W8961N all-in-one ADSL2+ modem router providing reliable Wi-Fi coverage and wired connectivity for home and office."
-  },
-  {
-    "name": "Apple 61W USB-C Power Adapter",
-    "category": "Tech Accessories",
-    "brand": "Apple",
-    "price": "Enquire for price",
-    "image": "catalogue-images/Apple 61 W USB-C Power Adapter.jpg",
-    "variants": [
-      "61W Fast Charge",
-      "USB-C Port",
-      "MacBook Pro / Air Compatible",
-      "Genuine Quality"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "Apple 61W USB-C power adapter delivering fast, efficient charging at home, in the office, or on the go for MacBook and USB-C devices."
-  },
-  {
-    "name": "Yesido 90W Universal Fast Desktop Charger",
-    "category": "Tech Accessories",
-    "brand": "Yesido",
-    "price": "Enquire for price",
-    "image": "catalogue-images/Yesido 90 W Universal.jpg",
-    "variants": [
-      "90W Max Output",
-      "Multi-Port GaN Tech",
-      "Fast Charge Compatible",
-      "Smart Power Delivery"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "Yesido 90W universal high-speed desktop fast charger supporting multiple laptops, smartphones, and tablets simultaneously."
-  },
-  {
-    "name": "M-TK TG7211 Wired USB Keyboard",
-    "category": "Tech Accessories",
-    "brand": "M-TK",
-    "price": "Enquire for price",
-    "image": "catalogue-images/M-TK TG7211 Wired USB Keyboard.jpg",
-    "variants": [
-      "Full Size UK Layout",
-      "Spill Resistant",
-      "Plug & Play USB",
-      "Silent Keystroke"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "M-TK TG7211 durable full-sized wired USB keyboard with standard UK layout and comfortable silent tactile keys."
-  },
-  {
-    "name": "Huawei P30 Pro",
-    "category": "Smartphones",
-    "brand": "Huawei",
-    "price": "Enquire for price",
-    "image": "catalogue-images/Huawei P30 Pro.webp",
-    "variants": [
-      "128GB / 256GB",
-      "Unlocked",
-      "Leica Quad Camera",
-      "Breathing Crystal / Black",
-      "OLED Curved Display"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "Huawei P30 Pro flagship smartphone with Leica quad-camera system, 50x periscope zoom, Kirin 980, and SuperCharge."
-  },
-  {
-    "name": "Samsung Galaxy S22 5G",
-    "category": "Smartphones",
-    "brand": "Samsung",
-    "price": "Enquire for price",
-    "image": "catalogue-images/Samsung Galaxy S22.webp",
-    "variants": [
-      "128GB / 256GB",
-      "Unlocked",
-      "Dynamic AMOLED 2X 120Hz",
-      "Phantom Black / Green",
-      "Grade A"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "Samsung Galaxy S22 5G with Pro-grade 50MP triple camera, Armor Aluminum frame, Nightography, and fast wireless charging."
-  },
-  {
-    "name": "Samsung Galaxy S22 Ultra 5G",
-    "category": "Smartphones",
-    "brand": "Samsung",
-    "price": "Enquire for price",
-    "image": "catalogue-images/Samsung Galaxy S22 Ultra.webp",
-    "variants": [
-      "128GB / 256GB / 512GB",
-      "Unlocked",
-      "Embedded S-Pen",
-      "108MP Quad Camera",
-      "Phantom Black / Burgundy",
-      "Grade A"
-    ],
-    "models": [],
-    "flavors": [],
-    "description": "Samsung Galaxy S22 Ultra 5G featuring built-in S Pen, 100x Space Zoom camera system, 6.8-inch QHD+ 120Hz AMOLED display, and 5000mAh battery."
-  }
+  makeProduct('iPhone 15 Pro (128GB, Grade A+)', 'Smartphones', 'Apple', '£490', 'iPhone 15 Pro 128GB.jpg'),
+  makeProduct('iPhone 15 (128GB, Grade A)', 'Smartphones', 'Apple', '£385', 'iPhone 15 128GB local.jpg'),
+  makeProduct('iPhone 14 Pro (256GB)', 'Smartphones', 'Apple', '£360', 'iPhone 14 Pro local.jpg'),
+  makeProduct('iPhone 13 Pro (128GB, Grade A)', 'Smartphones', 'Apple', '£335', 'iPhone 13 Pro 128GB.jpg'),
+  makeProduct('iPhone 13 (128GB, Midnight, Grade A)', 'Smartphones', 'Apple', '£260', 'iPhone 13 Midnight local.jpg'),
+  makeProduct('iPhone 13 (128GB, White/Pink)', 'Smartphones', 'Apple', '£250', 'iPhone 13 White local.jpg'),
+  makeProduct('iPhone 12 Pro (128GB)', 'Smartphones', 'Apple', '£240', 'iPhone 12 Pro local.jpg'),
+  makeProduct('iPhone 12 (128GB, Grade A)', 'Smartphones', 'Apple', '£220', 'iPhone 12 local.jpg'),
+  makeProduct('iPhone 11 (64GB, Purple)', 'Smartphones', 'Apple', '£160', 'iPhone 11 Purple 64GB.jpg'),
+  makeProduct('iPhone 11 (64GB, Black)', 'Smartphones', 'Apple', '£160', 'iPhone 11 Black local.jpg'),
+  makeProduct('iPhone XS Max (64GB)', 'Smartphones', 'Apple', '£150', 'iPhone XS Max local.jpg'),
+  makeProduct('iPhone 7 (32GB)', 'Smartphones', 'Apple', '£70', 'iPhone 7 local.png'),
+  makeProduct('Samsung Galaxy S23 (256GB)', 'Smartphones', 'Samsung', '£250', 'Samsung Galaxy S23 256GB.jpg'),
+  makeProduct('Samsung Galaxy A37 5G (128GB)', 'Smartphones', 'Samsung', '£260', 'Samsung Galaxy A37 5G.webp'),
+  makeProduct('Samsung Galaxy A27 5G (128GB)', 'Smartphones', 'Samsung', '£235', 'Samsung Galaxy A27 5G.jpg'),
+  makeProduct('Samsung Galaxy A18 (128GB)', 'Smartphones', 'Samsung', '£205', 'Samsung Galaxy A18 128GB.png'),
+  makeProduct('Samsung Galaxy A17 5G (128GB)', 'Smartphones', 'Samsung', '£190', 'Samsung Galaxy A17 5G local.jpg'),
+  makeProduct('Samsung Galaxy A17 (128GB)', 'Smartphones', 'Samsung', '£170', 'Samsung Galaxy A17 128GB.jpg'),
+  makeProduct('Samsung Galaxy A08 (64GB)', 'Smartphones', 'Samsung', '£160', 'Samsung Galaxy A08 64GB.jpg'),
+  makeProduct('Samsung Galaxy A07 (64GB)', 'Smartphones', 'Samsung', '£140', 'Samsung Galaxy A07.jpg'),
+  makeProduct('OnePlus 9 Pro (256GB)', 'Smartphones', 'OnePlus', '£170', 'OnePlus 9 Pro 256GB.jpg'),
+  makeProduct('Xiaomi Redmi Note 14 Pro (256GB)', 'Smartphones', 'Xiaomi', '£160', 'Xiaomi Redmi Note 14 Pro 256GB.jpg'),
+  makeProduct('Doro Senior / Basic Feature Phone', 'Smartphones', 'Doro', '£100', 'Doro 6040 local.jpg'),
+
+  makeProduct('Apple AirPods Pro', 'Audio', 'Apple', 'Enquire for price', 'AirPods Pro local.jpg'),
+  makeProduct('Samsung Galaxy Buds2 Pro', 'Audio', 'Samsung', 'Enquire for price', 'Samsung Galaxy Buds2 Pro.jpg'),
+  makeProduct('Samsung Galaxy Buds3', 'Audio', 'Samsung', 'Enquire for price', 'Samsung Galaxy Buds3.jpg'),
+  makeProduct('JBL Wave 300TWS', 'Audio', 'JBL', 'Enquire for price', 'JBL Wave 300TWS alternate.jpg'),
+  makeProduct('XO-G42 ANC+ENC Dual Mic True Wireless Earbuds', 'Audio', 'XO', 'Enquire for price', 'XO-G42 ANC ENC Earbuds.jpg'),
+  makeProduct('MH TECH MH21 Earbuds', 'Audio', 'MH TECH', 'Enquire for price', 'Generic TWS Earbuds sample local.jpg', 'MH TECH MH21 earbuds. The displayed photo is a representative true wireless earbud image.'),
+  makeProduct('Yesido TWS48 Earbuds', 'Audio', 'Yesido', 'Enquire for price', 'Generic TWS Earbuds sample local.jpg', 'Yesido TWS48 earbuds. The displayed photo is representative; exact model photo was unavailable.'),
+  makeProduct('Ven-Dens VD-BT034 Wireless Earbuds', 'Audio', 'Ven-Dens', 'Enquire for price', 'Ven-Dens Wireless Earbuds sample local.jpg', 'Ven-Dens wireless earbuds. Photo is a representative Ven-Dens model.'),
+  makeProduct('Budi True Wireless Stereo Earbuds', 'Audio', 'Budi', 'Enquire for price', 'Budi True Wireless Earbuds.jpg'),
+  makeProduct('BlackBerry Universal Stereo Headset (Wired)', 'Audio', 'BlackBerry', 'Enquire for price', 'BlackBerry Wired Stereo Headset.jpg'),
+  makeProduct('Mr Gadgets Wired Earphones (White, Lightning / 3.5mm)', 'Audio', 'Mr Gadgets', 'Enquire for price', 'Mr Gadgets White Wired Earphones.jpg'),
+  makeProduct('Monarch Wired Earphones (White)', 'Audio', 'Monarch', 'Enquire for price', 'Monarch White Wired Earphones generic.jpg', 'Monarch white wired earphones. The photo is a representative wired headset.'),
+  makeProduct('Best USB Data Cable / Wired Earphones (Red/White Pack)', 'Audio', 'Best USB', 'Enquire for price', 'Lightning Earphones sample local.jpg', 'Wired earphones from the red/white pack. Photo is representative.'),
+  makeProduct('Assorted Boxed Headphones / Headsets', 'Audio', 'Assorted', '£12.00–£15.00', 'Generic TWS Earbuds sample local.jpg', 'Assorted boxed headphones and headsets; selected boxes are £12–£15.'),
+  makeProduct('JBL Go Essential Bluetooth Speaker (Blue)', 'Audio', 'JBL', 'Enquire for price', 'JBL Go Essential Blue.png'),
+  makeProduct('JBL Go Essential Bluetooth Speaker (Black)', 'Audio', 'JBL', 'Enquire for price', 'JBL Go Essential Black.png'),
+  makeProduct('Charge 8 Portable Bluetooth Speaker (with carry handle)', 'Audio', 'Charge', 'Enquire for price', 'Charge 8 Portable Speaker with Handle.jpg'),
+  makeProduct('Compact Wireless Speaker (Blue/Black)', 'Audio', 'Assorted', 'Enquire for price', 'Compact Wireless Speaker Blue.jpg'),
+  makeProduct('Portable Digital Player', 'Audio', 'Assorted', 'Enquire for price', 'Portable Digital Player generic.jpg'),
+
+  makeProduct('Ten Space Magnetic Wireless Portable Charger (10,000mAh, 14mm Ultra Slim)', 'Power & Charging', 'Ten Space', 'Enquire for price', 'Ten Space 10000mAh Magnetic Power Bank.jpg'),
+  makeProduct('Budi 10,000mAh 20W PD+QC3.0 Mini Power Bank', 'Power & Charging', 'Budi', 'Enquire for price', 'Budi 10000mAh power bank.jpg'),
+  makeProduct('Super Fast Power Bank with Built-in Cables (22.5W, T-K16)', 'Power & Charging', 'Tranyoo', 'Enquire for price', 'Tranyoo T-K16 Power Bank.jpg'),
+  makeProduct('MTK 90W Automatic Laptop Adapter (TA0323, Multi-tip)', 'Power & Charging', 'MTK', 'Enquire for price', 'MTK 90W Laptop Adapter TA0323.jpg'),
+  makeProduct('Tranyoo 65W Multi-Port Fast Charger (2x Type-C + USB-A)', 'Power & Charging', 'Tranyoo', 'Enquire for price', 'Tranyoo 65W Multi-Port Charger.jpg'),
+  makeProduct('Intek PD45W GaN Fast Charger with Cable (IN53)', 'Power & Charging', 'Intek', 'Enquire for price', 'Intek Charger sample local.jpg', 'Intek fast charger. The displayed image is a representative Intek charger; exact IN53 image unavailable.'),
+  makeProduct('20W GaN Fast Wall Charger (White)', 'Power & Charging', 'Assorted', 'Enquire for price', '20W GaN Fast Wall Charger generic.png', '20W GaN fast wall charger. Displayed photo is a representative charger.'),
+  makeProduct('Mr Gadgets 15W Wireless Chargepad (PowerCircle)', 'Power & Charging', 'Mr Gadgets', 'Enquire for price', 'PowerCircle Wireless Pad sample local.jpg'),
+  makeProduct('Tranyoo 5W Home Charger (UK 3-Pin, TK-HC01)', 'Power & Charging', 'Tranyoo', 'Enquire for price', 'Intek Charger sample local.jpg', 'Tranyoo 5W UK wall charger. Photo is a representative compact charger.'),
+  makeProduct('MTK 1A USB Wall Charger (UK 3-Pin)', 'Power & Charging', 'MTK', 'Enquire for price', 'Intek Charger sample local.jpg', 'MTK USB wall charger. Photo is a representative compact charger.'),
+  makeProduct('Budi Car Charger (PD 20W / QC 3.0)', 'Power & Charging', 'Budi', 'Enquire for price', 'Intek Charger sample local.jpg', 'Budi car charger. Photo is representative of a compact charger; exact model image unavailable.'),
+  makeProduct('Universal Travel Adapter (25W)', 'Power & Charging', 'Assorted', 'Enquire for price', 'Universal Travel Adapter sample local.jpg'),
+  makeProduct('A to Z UK Tourist Adaptor (AZ-ADT01)', 'Power & Charging', 'A to Z', 'Enquire for price', 'UK Tourist Adapter generic.jpg', 'A to Z UK tourist adaptor. Photo shows a representative travel adaptor.'),
+  makeProduct('Go-Des 7-in-2 USB 3.0 Hub / Adapter', 'Power & Charging', 'Go-Des', 'Enquire for price', 'Go-Des 7-in-2 Hub.jpg'),
+  makeProduct('Go-Des 7-Port USB 2.0 / 3.0 Hub (GD-UC706)', 'Power & Charging', 'Go-Des', 'Enquire for price', 'Go-Des GD-UC706 7-Port Hub.jpg'),
+  makeProduct('DisplayPort Adapter (White)', 'Power & Charging', 'Assorted', 'Enquire for price', 'White DisplayPort HDMI Adapter.jpg'),
+  makeProduct('AZ USB-C OTG / Adapter (AZ-OT01)', 'Power & Charging', 'AZ', 'Enquire for price', 'USB-C OTG Adapter generic.jpg', 'AZ USB-C OTG adapter. Photo is a representative OTG adapter.'),
+  makeProduct('Monarch USB-C to 3.5mm Audio Adapter', 'Power & Charging', 'Monarch', 'Enquire for price', 'USB-C to 3.5mm Audio Adapter generic.jpg', 'Monarch USB-C audio adapter. Photo is representative of this adapter type.'),
+  makeProduct('Monarch Adapter / Dongle', 'Power & Charging', 'Monarch', 'Enquire for price', 'USB-C OTG Adapter generic.jpg', 'Monarch adapter/dongle. Photo is representative of a USB-C adapter.'),
+
+  makeProduct('Earldom 60W Nylon Braided PD Fast Charging Cable (EC-188C-C)', 'Cables', 'Earldom', 'Enquire for price', 'Earldom EC-188C-C 60W Cable.webp'),
+  makeProduct('WYE Fast Charging Cable (USB-C to USB-C)', 'Cables', 'WYE', 'Enquire for price', 'WYE USB-C Cable local.jpg'),
+  makeProduct('Mr Gadgets Fast Charging Cables (A-Series & N-Series)', 'Cables', 'Mr Gadgets', 'Enquire for price', 'USB-C cable sample local.jpg', 'Mr Gadgets A-Series and N-Series charge/data cables in assorted lengths and ratings.'),
+  makeProduct('AZ PD30W Fast Charge/Sync Cable (1m, Braided)', 'Cables', 'AZ', 'Enquire for price', 'Earldom EC-188C-C 60W Cable.webp', 'AZ 30W braided cable. The displayed photo is a representative braided charging cable.'),
+  makeProduct('AZ 5V/3A Fast Charge/Sync Cable (1m, AZ26 / AZ27)', 'Cables', 'AZ', 'Enquire for price', 'USB-C cable sample local.jpg'),
+  makeProduct('Monarch USB-C to USB-A Cable (P-Series, 1.2m / 4ft)', 'Cables', 'Monarch', 'Enquire for price', 'USB-C to USB-C Cable sample local.jpg', 'Monarch P-Series USB-C to USB-A cable. Photo is representative of a USB-C cable.'),
+  makeProduct('Fast Data / Charge Cable (Green/White Pack, 2.4A)', 'Cables', 'Assorted', 'Enquire for price', '4-in-1 Cable sample local.webp'),
+  makeProduct('High Speed / Full Speed Charge & Data Cable (Red/Black)', 'Cables', 'Assorted', 'Enquire for price', 'USB-C cable sample local.jpg'),
+  makeProduct('3-in-1 Charge Cable / Coiled Green Cable', 'Cables', 'Assorted', 'Enquire for price', '4-in-1 Cable sample local.webp', '3-in-1 charge cable. Photo shows a representative multi-connector cable.'),
+  makeProduct('Jia Yue USB Print Data Cables', 'Cables', 'Jia Yue', 'Enquire for price', 'USB-C to USB-C Cable sample local.jpg', 'Jia Yue printer data cable. Photo is representative of a USB data cable.'),
+  makeProduct('AZ Cat5e / Ethernet Network Cable', 'Cables', 'AZ', 'Enquire for price', 'AZ Cat5e Ethernet Cable local.jpg'),
+
+  makeProduct('Assorted Flip / Wallet Phone Cases', 'Cases & Protection', 'Assorted', '£10.00', 'Assorted Wallet Case sample local.jpg', 'Assorted flip and wallet cases for selected Samsung, Pixel and other models; £10 each.'),
+  makeProduct('Assorted iPhone & Samsung Cases (MagSafe, Silicone, Flip / Wallet)', 'Cases & Protection', 'Assorted', '£11.99–£14.99', 'MagSafe Case sample local.jpg', 'Assorted iPhone and Samsung cases, including MagSafe, silicone, flip/wallet and anti-shock styles. £11.99–£14.99.'),
+  makeProduct('JLW Black Protective Phone Case', 'Cases & Protection', 'JLW', 'Enquire for price', 'Samsung Protective Case sample local.jpg', 'JLW black protective phone case. Photo is representative of a protective case.'),
+  makeProduct('KingKong Glass Tempered Screen Protectors', 'Cases & Protection', 'KingKong', 'Enquire for price', 'KingKong Tempered Glass Protector.jpg'),
+  makeProduct('Ven-Dens Tempered Glass / Full Glue / Curve Glass / 10D HD Protectors', 'Cases & Protection', 'Ven-Dens', 'Enquire for price', 'Ven-Dens Tempered Screen Protector local.webp'),
+  makeProduct('Standard Tempered Glass Screen Protectors', 'Cases & Protection', 'Assorted', 'Enquire for price', 'Standard Tempered Screen Protector local.jpg'),
+
+  makeProduct('Sony PlayStation 5 (PS5) DualSense Wireless Controller (Black)', 'Gaming', 'Sony', 'Enquire for price', 'PS5 DualSense Black.jpg'),
+  makeProduct('Sony PlayStation 5 (PS5) DualSense Wireless Controller (White)', 'Gaming', 'Sony', 'Enquire for price', 'PS5 DualSense local.webp'),
+  makeProduct('Sony PlayStation 4 (PS4) DualShock 4 Wireless Controller (Black)', 'Gaming', 'Sony', 'Enquire for price', 'PS4 DualShock 4 local.jpg'),
+
+  makeProduct('Replacement Smartphone Batteries (Assorted Models)', 'Parts & Repair', 'Assorted', 'Enquire for price', 'Replacement Smartphone Battery generic.jpg', 'Replacement batteries for assorted smartphone models. Photo is a representative battery; contact the store for available models.'),
+  makeProduct('Kingfriend USB Flash Drives (32GB, 128GB)', 'Parts & Repair', 'Kingfriend', 'Enquire for price', '128GB Flash Drive sample local.webp', 'Kingfriend USB flash drives in 32GB and 128GB. Photo is representative storage media.'),
+  makeProduct('Memory Cards / MicroSD Cards (16GB, 128GB)', 'Parts & Repair', 'Assorted', 'Enquire for price', 'MicroSD Card sample local.jpg', 'MicroSD memory cards in assorted capacities including 16GB and 128GB.'),
+  makeProduct('Pro Tech Precision Screwdriver / Repair Kit', 'Parts & Repair', 'Pro Tech', 'Enquire for price', 'Pro Tech Precision Screwdriver Kit.jpg'),
+  makeProduct('Screen Cleaning Spray Bottle', 'Parts & Repair', 'Assorted', 'Enquire for price', 'Phone Screen Cleaning Spray.jpg'),
+
+  makeProduct('Car Mobile Phone Holders / Suction Brackets', 'Holders & Accessories', 'Assorted', 'Enquire for price', 'Go-Des Car Phone Mount local.jpg'),
+  makeProduct('Anti-Vibration Bike / Motorcycle Phone Holder', 'Holders & Accessories', 'Assorted', 'Enquire for price', 'Bike Phone Mount local.jpg'),
+  makeProduct('Sports Running Armband Phone Holder', 'Holders & Accessories', 'Assorted', 'Enquire for price', 'Running Phone Armband.jpg'),
+  makeProduct('4G Mobile WiFi Pocket Router', 'Holders & Accessories', 'Assorted', 'Enquire for price', '4G mobile WiFi router local.jpg'),
+  makeProduct('9-in-1 Universal TV Remote Control', 'Holders & Accessories', 'Assorted', 'Enquire for price', 'Universal 9-in-1 TV Remote.jpg'),
+  makeProduct('2026 Wall Calendar', 'Holders & Accessories', 'Assorted', 'Enquire for price', '2026 Wall Calendar generic.jpg', '2026 wall calendar. Photo is a representative calendar image.')
 ];

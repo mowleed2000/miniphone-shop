@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Product &amp; Tech Catalogue | Mini Phone Shop</title>
-    <meta name="description" content="Browse live in-store stock — laptops, PC components, smartphones, adapters, cables, and tech accessories. Free diagnostics. Call 07944 668670.">
+    <meta name="description" content="Browse smartphones, audio, chargers, cables, cases, gaming accessories, repair items, and more at Mini Phone Shop. Call 07944 668670.">
     <link rel="stylesheet" href="style.css?v=20261118_at1">
     <link rel="preload" href="fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -132,7 +132,7 @@
     <section class="catalogue-page-banner">
         <span class="catalogue-badge">IN-STORE INVENTORY</span>
         <h2>Product &amp; Tech Catalogue</h2>
-        <p>Browse live in-store stock — refurbished laptops, PC components, smartphones, adapters, and accessories at 67 Putney High St, Putney.</p>
+        <p>Browse our smartphones, audio, chargers, cables, cases, gaming accessories, and more at 67 Putney High St, Putney.</p>
     </section>
 
     <!-- Main Section with Left Sidebar & Products Grid -->
@@ -147,28 +147,44 @@
                         <span><i class="fa-solid fa-layer-group"></i> All Products</span>
                         <span class="item-count-pill">19</span>
                     </li>
-                    <li class="sidebar-nav-item" onclick="selectCategory('Laptops & Computers', this)">
-                        <span><i class="fa-solid fa-laptop"></i> Laptops &amp; Computers</span>
-                        <span class="item-count-pill">5</span>
-                    </li>
-                    <li class="sidebar-nav-item" onclick="selectCategory('PC Components & Hardware', this)">
-                        <span><i class="fa-solid fa-memory"></i> PC Components &amp; Hardware</span>
-                        <span class="item-count-pill">6</span>
-                    </li>
                     <li class="sidebar-nav-item" onclick="selectCategory('Smartphones', this)">
                         <span><i class="fa-solid fa-mobile-screen"></i> Smartphones</span>
+                        <span class="item-count-pill">23</span>
+                    </li>
+                    <li class="sidebar-nav-item" onclick="selectCategory('Audio', this)">
+                        <span><i class="fa-solid fa-headphones"></i> Audio</span>
+                        <span class="item-count-pill">19</span>
+                    </li>
+                    <li class="sidebar-nav-item" onclick="selectCategory('Power & Charging', this)">
+                        <span><i class="fa-solid fa-plug"></i> Power &amp; Charging</span>
+                        <span class="item-count-pill">19</span>
+                    </li>
+                    <li class="sidebar-nav-item" onclick="selectCategory('Cables', this)">
+                        <span><i class="fa-solid fa-link"></i> Cables</span>
+                        <span class="item-count-pill">11</span>
+                    </li>
+                    <li class="sidebar-nav-item" onclick="selectCategory('Cases & Protection', this)">
+                        <span><i class="fa-solid fa-shield-halved"></i> Cases &amp; Protection</span>
+                        <span class="item-count-pill">6</span>
+                    </li>
+                    <li class="sidebar-nav-item" onclick="selectCategory('Gaming', this)">
+                        <span><i class="fa-solid fa-gamepad"></i> Gaming</span>
                         <span class="item-count-pill">3</span>
                     </li>
-                    <li class="sidebar-nav-item" onclick="selectCategory('Tech Accessories', this)">
-                        <span><i class="fa-solid fa-headphones"></i> Tech Accessories</span>
+                    <li class="sidebar-nav-item" onclick="selectCategory('Parts & Repair', this)">
+                        <span><i class="fa-solid fa-screwdriver-wrench"></i> Parts &amp; Repair</span>
                         <span class="item-count-pill">5</span>
+                    </li>
+                    <li class="sidebar-nav-item" onclick="selectCategory('Holders & Accessories', this)">
+                        <span><i class="fa-solid fa-mobile-screen-button"></i> Holders &amp; Accessories</span>
+                        <span class="item-count-pill">6</span>
                     </li>
                 </ul>
             </aside>
 
             <!-- Right Main Content -->
             <main class="catalogue-main">
-                <input type="text" id="catalogueSearch" class="search-bar-input" placeholder="🔍 Search laptops, components, smartphones, adapters, or accessories..." onkeyup="filterProducts()">
+                <input type="text" id="catalogueSearch" class="search-bar-input" placeholder="🔍 Search phones, audio, chargers, cables, cases, or accessories..." onkeyup="filterProducts()">
                 
                 <div class="catalogue-products-grid" id="catalogueGrid">
                     <!-- Products rendered by catalogue.js from catalogue-data.js -->
