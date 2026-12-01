@@ -7,7 +7,7 @@ window.DEVICE_PAGES = [
         file: 'device-iphone.html',
         image: 'assets/devices/iphone.jpg',
         title: 'iPhone Repair in Putney | Mini Phone Shop',
-        description: 'iPhone screen, battery, charging port and water damage repairs at 67 Putney High St, Putney. Walk in or book a call-out. 07944 668670.',
+        description: 'iPhone screen, battery, charging port and water damage repairs at 67 Putney High St, Putney. Walk in for repairs at our Putney shop. 07944 668670.',
         intro: 'Cracked glass, a battery that dies at lunch, a loose Lightning or USB-C port, or a wet iPhone — bring it to 67 Putney High St, Putney. We look at that model on the counter, quote first, and only start when you agree.',
         models: ['iPhone 11', 'iPhone 12', 'iPhone 13', 'iPhone 13 Pro', 'iPhone 14', 'iPhone 14 Pro', 'iPhone 14 Pro Max', 'iPhone 15', 'iPhone 15 Pro', 'iPhone 15 Pro Max', 'iPhone 16', 'iPhone 16 Plus', 'iPhone 16 Pro', 'iPhone 16 Pro Max', 'iPhone SE', 'Other / not sure'],
         issues: [

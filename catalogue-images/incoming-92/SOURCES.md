@@ -1,9 +1,13 @@
 # Product image source notes
 
-These images are staged and mapped to the current 80-product inventory in `catalogue-data.js`. Images described as representative are generic product-type examples, not confirmed photographs of the exact stock item.
+These images are staged and mapped to the current 79-product inventory in `catalogue-data.js`. Images described as representative are generic product-type examples, not confirmed photographs of the exact stock item.
 
 | Staged file | Product | Source page |
 |---|---|---|
+| `Samsung Galaxy A17 128GB compressed.jpg` | Samsung Galaxy A17 (128GB), optimized catalogue copy | Locally resized and recompressed from the staged image |
+| `Samsung Galaxy A18 128GB compressed.jpg` | Samsung Galaxy A18 (128GB), optimized catalogue copy | Locally resized and recompressed from the staged image |
+| `JBL Go Essential Blue compressed.jpg` | JBL Go Essential Bluetooth Speaker (Blue), optimized catalogue copy | Locally resized and recompressed from the staged image |
+| `Samsung Galaxy S23 256GB updated.jpg` | Samsung Galaxy S23 (256GB) | Supplied by the shop owner |
 | `Samsung Galaxy A37 5G.webp` | Samsung Galaxy A37 5G | [Innwa](https://innwa.com.mm/product-detail/samsung-galaxy-a37-5g-8256gb-2625) |
 | `Samsung Galaxy A27 5G.jpg` | Samsung Galaxy A27 5G | [Microless](https://global.microless.com/product/samsung-galaxy-a27-5g/) |
 | `Samsung Galaxy A18 128GB.png` | Samsung Galaxy A18 128GB | [Bonne-Promo](https://www.bonne-promo.com/prix/26722/samsung-galaxy-a18-4g-128go-bleu-clair-smartphone) |

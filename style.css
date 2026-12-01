@@ -2757,3 +2757,15 @@ input, textarea, select {
 .device-issue-grid .service-card, .visit-toggle label { color: #334155 !important; }
 .device-model-chip { background: #ffffff !important; color: #334155 !important; border-color: #cbd5e1 !important; }
 .device-model-chip.is-active, .device-model-chip:hover { color: #1d4ed8 !important; background: #eff6ff !important; }
+
+
+/* Accessible light surfaces for shared service-page components. */
+.sl-card, .sl-step, .sl-trust, .sl-review, .sl-form-wrap .enquiry-form, .faq-accordion-item { background: #ffffff !important; color: #0f172a !important; border: 1px solid #dbe5f1 !important; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06) !important; }
+.sl-card h3, .sl-step h3, .sl-trust h3, .sl-review cite, .faq-accordion-item summary, .timeline-card h4 { color: #0f172a !important; }
+.sl-card p, .sl-step p, .sl-trust p, .sl-review p, .sl-note, .faq-accordion-content, .contact-mini-list, .brand-pill, .timeline-card p { color: #475569 !important; }
+.faq-accordion-item summary:hover, .faq-accordion-item summary:focus-visible { color: #1d4ed8 !important; }
+.sl-trust i, .sl-step-num, .faq-accordion-item summary::after { color: #1d4ed8 !important; }
+.timeline-card, .brand-pill { background: #ffffff !important; border-color: #dbe5f1 !important; }
+.faq-accordion-item[open] { border-color: #bfdbfe !important; }
+.hero-highlights .highlight-item strong { color: #0f172a !important; }
+.hero-highlights .highlight-item span { color: #475569 !important; }

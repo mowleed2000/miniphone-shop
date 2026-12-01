@@ -24,7 +24,6 @@
         html += '<div class="contact-mini-list" style="margin-top:18px;">';
         html += '<div><i class="fa-solid fa-location-dot" style="color:var(--primary);"></i> 67 Putney High St, London SW15 1SR</div>';
         html += '<div><i class="fa-brands fa-whatsapp" style="color:#25d366;"></i> <a href="https://wa.me/447944668670" target="_blank" rel="noopener">07944 668670</a></div>';
-        html += '<div><i class="fa-solid fa-envelope" style="color:var(--primary);"></i> <a href="mailto:miniphoneshop67@gmail.com">miniphoneshop67@gmail.com</a></div>';
         html += '</div>';
         html += '<div class="sl-cta-row">';
         html += '<a class="btn btn-primary" href="tel:07944668670"><i class="fa-solid fa-phone"></i> Call the shop</a>';
@@ -42,10 +41,7 @@
         return html;
     }
 
-    function findExistingFormSection(mount) {
-        var callout = document.getElementById('callout-form');
-        if (callout && !mount.contains(callout)) return callout;
-
+    function findExistingFormSection(mount) {
         var forms = document.querySelectorAll('form.enquiry-form');
         for (var i = 0; i < forms.length; i++) {
             if (mount.contains(forms[i])) continue;
