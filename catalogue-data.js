@@ -47,8 +47,6 @@ const productsData = [
   makeProduct('Charge 8 Portable Bluetooth Speaker (with carry handle)', 'Audio', 'Charge', 'Enquire for price', 'Charge 8 Portable Speaker with Handle.jpg'),
   makeProduct('Compact Wireless Speaker, Blue & Black', 'Audio', 'Audio Accessories', 'Enquire for price', 'Compact Wireless Speaker Blue.jpg'),
   makeProduct('Portable Digital Music Player', 'Audio', 'Audio Accessories', 'Enquire for price', 'Portable Digital Player generic.jpg'),
-
-  makeProduct('Ten Space Magnetic Wireless Portable Charger (10,000mAh, 14mm Ultra Slim)', 'Power & Charging', 'Ten Space', 'Enquire for price', 'Ten Space 10000mAh Magnetic Power Bank.jpg'),
   makeProduct('Budi 10,000mAh 20W PD+QC3.0 Mini Power Bank', 'Power & Charging', 'Budi', 'Enquire for price', 'Budi 10000mAh power bank.jpg'),
   makeProduct('Tranyoo T-K16 Power Bank, 22.5W', 'Power & Charging', 'Tranyoo', 'Enquire for price', 'Tranyoo T-K16 Power Bank.jpg', 'Portable power bank with built-in charging cables and 22.5W output.'),
   makeProduct('MTK 90W Automatic Laptop Adapter (TA0323, Multi-tip)', 'Power & Charging', 'MTK', 'Enquire for price', 'MTK 90W Laptop Adapter TA0323.jpg'),

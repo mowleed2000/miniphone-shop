@@ -2741,3 +2741,19 @@ input, textarea, select {
         grid-template-columns: none;
     }
 }
+
+
+/* Finish the light theme on the catalogue and repair device selectors. */
+.catalogue-showcase-section { background: #f5f8fc !important; }
+.catalogue-page-banner h2, .catalogue-page-banner p, .catalogue-sidebar, .catalogue-sidebar .sidebar-title, .catalogue-sidebar .sidebar-nav-item, .catalogue-sidebar .sidebar-nav-item .item-count-pill, .catalogue-card-content, .catalogue-card-content h3, .catalogue-card-content p, .catalogue-main .search-bar-input { color: #0f172a !important; }
+.catalogue-sidebar, .catalogue-main .search-bar-input, .catalogue-card, .catalogue-card-content { background: #ffffff !important; border-color: #dbe5f1 !important; }
+.catalogue-sidebar .sidebar-title { border-bottom-color: #dbe5f1 !important; }
+.catalogue-sidebar .sidebar-nav-item:hover, .catalogue-sidebar .sidebar-nav-item.active { background: #2563eb !important; color: #ffffff !important; }
+.catalogue-sidebar .sidebar-nav-item:hover .item-count-pill, .catalogue-sidebar .sidebar-nav-item.active .item-count-pill { color: #ffffff !important; }
+.catalogue-card-content .product-summary-text, .catalogue-card-content .models-label { color: #475569 !important; }
+.category-tag-badge { background: #eff6ff !important; color: #1d4ed8 !important; border-color: #bfdbfe !important; box-shadow: none !important; }
+.device-hub-group h2, .device-pick-card h3 { color: #0f172a !important; }
+.device-pick-card { background: #ffffff !important; border-color: #dbe5f1 !important; }
+.device-issue-grid .service-card, .visit-toggle label { color: #334155 !important; }
+.device-model-chip { background: #ffffff !important; color: #334155 !important; border-color: #cbd5e1 !important; }
+.device-model-chip.is-active, .device-model-chip:hover { color: #1d4ed8 !important; background: #eff6ff !important; }
