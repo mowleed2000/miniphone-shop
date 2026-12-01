@@ -4,7 +4,7 @@
     var currentCategory = 'All Products';
     var imageObserver = null;
     var sentinelObserver = null;
-    var pageSize = 24;
+    var pageSize = 18;
     var visibleCount = pageSize;
     var renderedUntil = 0;
     var searchTimer = null;
@@ -160,7 +160,7 @@
         var imgHtml;
         if (product.image) {
             var src = encodeImagePath(product.image);
-            if (position < 6) {
+            if (position < 4) {
                 imgHtml = '<img src="' + src + '" alt="' + escapeHtml(product.name) + '" width="400" height="400" decoding="async" fetchpriority="high">';
             } else {
                 imgHtml = '<img data-src="' + src + '" alt="' + escapeHtml(product.name) + '" width="400" height="400" decoding="async" loading="lazy">';
@@ -392,10 +392,10 @@
                 var targetCategory = category;
                 if (category === 'Laptops' || category === 'Computers' || category === 'Laptops & Computers') targetCategory = 'Laptops & Computers';
                 if (category === 'Components' || category === 'PC Components & Hardware') targetCategory = 'PC Components & Hardware';
-                if (category === 'Accessories' || category === 'Tech Accessories') targetCategory = 'Tech Accessories';
+                if (category === 'Accessories' || category === 'Tech Accessories' || category === 'Power') targetCategory = 'Power & Charging';
                 if (category === 'Smartphones') targetCategory = 'Smartphones';
                 if (category === 'Gaming') targetCategory = 'Gaming';
-                if (category === 'Cases' || category === 'Protection & Cases') targetCategory = 'Protection & Cases';
+                if (category === 'Cases' || category === 'Protection & Cases') targetCategory = 'Cases & Protection';
 
                 var foundItem = null;
                 document.querySelectorAll('.sidebar-nav-item').forEach(function (item) {

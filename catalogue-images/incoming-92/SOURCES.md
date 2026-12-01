@@ -1,6 +1,6 @@
 # Product image source notes
 
-These images are staged and mapped to the replacement 92-item inventory in `catalogue-data.js`. Images described as representative are generic product-type examples, not confirmed photographs of the exact stock item.
+These images are staged and mapped to the current 80-product inventory in `catalogue-data.js`. Images described as representative are generic product-type examples, not confirmed photographs of the exact stock item.
 
 | Staged file | Product | Source page |
 |---|---|---|
@@ -21,7 +21,6 @@ These images are staged and mapped to the replacement 92-item inventory in `cata
 | `MTK 90W Laptop Adapter TA0323.jpg` | MTK 90W automatic laptop adapter, TA0323 | [Unity Pack](https://unitypack.co.uk/products/copy-of-65w-automatic-universal-laptop-adapter-11pcs-mseries-tips-1-2m-input-100-240v-60hz-50hz-1-5a-output-15v-20v-3-25a-max) |
 | `Portable Digital Player generic.jpg` | Portable digital player (generic placeholder) | [ManualsLib](https://www.manualslib.fr/manual/717524/Hifi-Walker-H2.html) |
 | `Samsung Galaxy Buds3.jpg` | Samsung Galaxy Buds3 | [Best Buy Canada](https://www.bestbuy.ca/en-ca/product/samsung-galaxy-buds3-in-ear-noise-cancelling-true-wireless-earbuds-white/17984588) |
-| `Earldom EC-188C-C 60W Cable.webp` | Earldom EC-188C-C 60W USB-C cable | [Raya Shop](https://www.rayashop.com/en/earldom-usb-c-to-usb-c-charging-cable-1-meter-60-watt-black-ec-188c-c-1) |
 | `JBL Go Essential Blue.png` | JBL Go Essential speaker, blue | [JBL](https://in.jbl.com/GO-ESSENTIAL-.html) |
 | `PS5 DualSense Black.jpg` | PS5 DualSense controller, black | [Switch](https://shop.switch.com.my/products/sony-playstation-5-dualsense%E2%84%A2-wireless-controller-midnight-black-cfi-zct1g01) |
 | `Universal 9-in-1 TV Remote.jpg` | 9-in-1 universal TV remote | [Satworld](https://www.satworld.ie/universal-tv-remote.html) |
@@ -49,7 +48,6 @@ These images are staged and mapped to the replacement 92-item inventory in `cata
 | `BlackBerry Wired Stereo Headset.jpg` | BlackBerry wired headset | [eBay UK](https://www.ebay.co.uk/itm/226079912687) |
 | `JBL Go Essential Blue.png` / `JBL Go Essential Black.png` | JBL Go Essential speakers | [JBL](https://in.jbl.com/GO-ESSENTIAL-.html) |
 | `Tranyoo T-K16 Power Bank.jpg` | Tranyoo T-K16 power bank | [Sep Mobile](https://sepmobile.ro/accesorii-telefon/acumulator-universal-extern-powerbank-10000mah-22-5w-fast-charge-tranyoo-t-k16-powerbank-43351/) |
-| `Tranyoo 65W Multi-Port Charger.jpg` | Tranyoo 65W multi-port charger | [Shopee Indonesia](https://shopee.co.id/) |
 | `Go-Des 7-in-2 Hub.jpg` / `Go-Des GD-UC706 7-Port Hub.jpg` | Go-Des USB hubs | [Go-Des](https://www.godes-elec.com/) / [Zore Aksesuar](https://www.zoreaksesuar.com/go-des-gd-uc706-7-usb-girisli-type-c-usb-hub) |
 | `White DisplayPort HDMI Adapter.jpg` | DisplayPort to HDMI adapter (representative) | [Ubuy](https://www.a.ubuy.com.kw/en/product/CL87RFS-onn-displayport-to-hdmi-adapter) |
 | `20W GaN Fast Wall Charger generic.png` | 20W GaN charger (representative) | [Baseus Brazil](https://baseusoficial.com.br/produtos/carregador-turbo-usb-c-gan5-20w-compacto/) |
@@ -58,8 +56,6 @@ These images are staged and mapped to the replacement 92-item inventory in `cata
 | `Phone Screen Cleaning Spray.jpg` | Screen cleaning spray (representative) | [MaxGaming](https://www.maxgaming.com/en/screen-cleaning/spray-screen-cleaner-2in1-portable-screen-cleaning) |
 | `Running Phone Armband.jpg` | Running phone armband | [eBuy7](https://www.ebuy7.com/zh/running-mobile-phone-arm-bag-for-men-and-women-outdoor-sports-equipment-armband-suitable-for-apple-huawei-fitness-arm-sleeve-arm-bag.html) |
 | `Universal 9-in-1 TV Remote.jpg` | Universal TV remote | [Satworld](https://www.satworld.ie/universal-tv-remote.html) |
-| `2026 Wall Calendar generic.jpg` | 2026 calendar (representative) | [Nest Homewares](https://www.nesthomewaresandgifts.com.au/products/2026-annie-franklin-wall-calendar) |
-| `USB-C OTG Adapter generic.jpg` | USB-C OTG adapter (representative) | [BigGo](https://biggo.com/) |
 | `USB-C to 3.5mm Audio Adapter generic.jpg` | USB-C audio adapter (representative) | [Danuri](https://www.danuri.io/) |
 
 ## Copied from Downloads

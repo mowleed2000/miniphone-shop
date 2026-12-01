@@ -100,7 +100,7 @@
         var trustItems = [
             { icon: 'fa-star', title: '4.7 on Google', text: '66 reviews for this Putney High St, Putney shop.' },
             { icon: 'fa-location-dot', title: 'Putney', text: '67 Putney High St, London SW15 1SR. Walk in seven days.' },
-            { icon: 'fa-clock', title: 'Open late', text: 'Mon–Sat 9:00am–7:00pm · Sun 10:00am–5:00pm' },
+            { icon: 'fa-clock', title: 'Open late', text: 'Mon–Sat 9:00am–7:00pm · Sun 11:00am–5:00pm' },
             { icon: 'fa-phone', title: 'Talk to the shop', text: 'Call or WhatsApp 07944 668670 before you travel if you want to check parts.' }
         ];
         if (data.warranty) {

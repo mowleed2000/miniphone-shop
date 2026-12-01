@@ -1,70 +1,45 @@
 (function () {
     'use strict';
 
+    var SHOP_WHATSAPP = '447944668670';
+
+    function fieldLabel(field) {
+        if (field.labels && field.labels.length) return field.labels[0].textContent.trim().replace(/\s+/g, ' ');
+        var parentLabel = field.closest('label');
+        if (parentLabel) return parentLabel.textContent.trim().replace(/\s+/g, ' ');
+        return (field.name || field.id || 'Details').replace(/[-_]+/g, ' ').replace(/\b\w/g, function (letter) { return letter.toUpperCase(); });
+    }
+
     function handleEnquiry(event) {
         event.preventDefault();
+        var form = event.currentTarget || event.target;
+        var fields = Array.prototype.slice.call(form.elements).filter(function (field) {
+            if (!field.name && !field.id) return false;
+            if (field.disabled || ['button', 'submit', 'reset', 'hidden', 'file'].indexOf((field.type || '').toLowerCase()) !== -1) return false;
+            if ((field.type === 'checkbox' || field.type === 'radio') && !field.checked) return false;
+            return String(field.value || '').trim() !== '';
+        });
 
-        var form = event.target;
-        var feedback = document.getElementById('formFeedback');
-        var submitBtn = form.querySelector('button[type="submit"]');
-        var originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
+        var serviceField = form.querySelector('[name="serviceType"], #serviceType');
+        var serviceName = serviceField && serviceField.value ? serviceField.value.trim() : 'Website enquiry';
+        var lines = ['Hello Mini Phone Shop, I would like to enquire.', 'Service: ' + serviceName];
+        fields.forEach(function (field) {
+            if (field === serviceField) return;
+            var value = String(field.value || '').trim();
+            if (field.type === 'checkbox') value = field.checked ? 'Yes' : value;
+            if (value) lines.push(fieldLabel(field) + ': ' + value);
+        });
 
-        if (submitBtn) {
-            submitBtn.disabled = true;
-            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+        var url = 'https://wa.me/' + SHOP_WHATSAPP + '?text=' + encodeURIComponent(lines.join('\n'));
+        var whatsappWindow = window.open(url, '_blank');
+        if (whatsappWindow) whatsappWindow.opener = null;
+
+        var feedback = form.querySelector('.form-feedback, .form-success-msg');
+        if (feedback) {
+            feedback.style.display = 'block';
+            feedback.style.color = '#166534';
+            feedback.textContent = 'Your enquiry is ready in WhatsApp. Review it there and press Send.';
         }
-
-        var nameEl = document.getElementById('name');
-        var phoneEl = document.getElementById('phone');
-        var deviceEl = document.getElementById('device');
-        var issueEl = document.getElementById('issue');
-        var conditionEl = document.getElementById('condition');
-        var serviceEl = document.getElementById('serviceType');
-        var serviceLabel = serviceEl && serviceEl.value ? serviceEl.value : '';
-
-        var formData = new FormData();
-        formData.append('access_key', '5bc83c79-247a-42c2-901d-72ec0b4e0573');
-        formData.append('name', nameEl ? nameEl.value : '');
-        formData.append('phone', phoneEl ? phoneEl.value : '');
-
-        if (deviceEl && conditionEl) {
-            formData.append('subject', 'Trade-In Valuation: ' + deviceEl.value);
-            formData.append('details', 'Device: ' + deviceEl.value + '\nCondition: ' + conditionEl.value);
-        } else if (deviceEl && issueEl) {
-            formData.append('subject', (serviceLabel ? serviceLabel + ': ' : 'New Repair Enquiry: ') + deviceEl.value);
-            formData.append('details', (serviceLabel ? 'Service: ' + serviceLabel + '\n' : '') + 'Device: ' + deviceEl.value + '\nIssue: ' + issueEl.value);
-        } else {
-            formData.append('subject', serviceLabel || 'Website Enquiry');
-        }
-
-        fetch('https://api.web3forms.com/submit', {
-            method: 'POST',
-            body: formData
-        })
-            .then(function (res) { return res.json(); })
-            .then(function (data) {
-                if (!feedback) return;
-                if (data.success) {
-                    feedback.style.color = '#f87171';
-                    feedback.textContent = 'Enquiry sent! We will contact you shortly.';
-                    form.reset();
-                } else {
-                    feedback.style.color = '#ef4444';
-                    feedback.textContent = 'Submission failed, please try again.';
-                }
-            })
-            .catch(function () {
-                if (feedback) {
-                    feedback.style.color = '#ef4444';
-                    feedback.textContent = 'Submission failed, check your network connection.';
-                }
-            })
-            .finally(function () {
-                if (submitBtn) {
-                    submitBtn.disabled = false;
-                    submitBtn.innerHTML = originalBtnHtml;
-                }
-            });
     }
 
     window.handleEnquiry = handleEnquiry;

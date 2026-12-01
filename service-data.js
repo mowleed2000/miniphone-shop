@@ -350,33 +350,9 @@ window.SERVICE_PAGES = {
             { q: 'Can I wait in the shop?', a: 'Simple Android glass jobs sometimes. iPad glass is often a longer adhesive job — we will give you a collect time.' }
         ]
     },
-    'call-out': {
-        formTitle: 'Call-Out Repair',
-        intro: 'If you cannot get to Putney, we can come to a home or office nearby for on-site phone and laptop work.',
-        included: [
-            { title: 'On-site screen & battery', text: 'Many phone screens and batteries can be done at your desk if we bring the part.' },
-            { title: 'Laptop at the office', text: 'SSD clones, RAM, and some screen jobs where the environment is suitable.' },
-            { title: 'Workshop fallback', text: 'Board-level and liquid jobs still come back to 67 Putney High St, Putney if they cannot be done on a table.' }
-        ],
-        trust: true,
-        process: [
-            { title: 'Diagnose', text: 'WhatsApp or call with the model, postcode, and the fault.' },
-            { title: 'Quote', text: 'We confirm whether it is an on-site job and what the visit involves before we set off.' },
-            { title: 'Repair', text: 'Work done at your address, or we collect for the shop if it needs the bench.' },
-            { title: 'Test', text: 'You see it working before we leave, or we arrange collection from the shop.' }
-        ],
-        pricing: 'Call-out availability and pricing depend on postcode and the job. Message 07944 668670 with your area.',
-        warranty: false,
-        faqs: [
-            { q: 'Which areas do you cover?', a: 'Putney and nearby South West London in the first instance. Send your postcode on WhatsApp and we will say if we can come.' },
-            { q: 'Is every repair done on site?', a: 'Screens, batteries and some laptop upgrades often are. Micro-soldering and liquid damage usually need the workshop.' },
-            { q: 'Do I need to be in?', a: 'Yes — someone needs to hand over the device and approve the quote.' },
-            { q: 'Can I still walk in instead?', a: 'Yes. The shop at 67 Putney High St, Putney is open seven days.' }
-        ]
-    },
     'trade-in': {
         formTitle: 'Trade-In & Cash',
-        intro: 'Bring a phone or laptop to the counter for a cash or part-exchange offer — working, cracked, or faulty.',
+        intro: 'Bring your phone to the counter for a cash or part-exchange offer. We accept working phones and phones with cracked screens.',
         included: [],
         trust: false,
         process: [
@@ -395,7 +371,7 @@ window.SERVICE_PAGES = {
         faqs: [
             { q: 'Do you buy cracked phones?', a: 'Yes, at a parts rate. Bring it in and we will show you the offer.' },
             { q: 'Must iCloud be off?', a: 'Yes for Apple. Android needs Google lock removed. We cannot take locked devices.' },
-            { q: 'Laptops as well as phones?', a: 'Yes — MacBooks and Windows laptops, working or faulty.' },
+            { q: 'Laptops as well as phones?', a: 'Yes — we can assess MacBooks and Windows laptops at the counter.' },
             { q: 'Is the website quote guaranteed?', a: 'The form is a request. The final figure is always after we see the device on Putney High St, Putney.' }
         ]
     },
